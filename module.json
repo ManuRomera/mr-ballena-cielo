@@ -1,0 +1,72 @@
+{
+  "id": "mr-ballena-cielo",
+  "title": "MR- La ballena que sostiene el cielo / The Whale That Holds the Sky",
+  "version": "1.6.0",
+  "authors": [
+    {
+      "name": "Manuel Romera Chinchilla",
+      "url": "https://github.com/ManuRomera"
+    }
+  ],
+  "description": "<p><strong>ES ·</strong> El puerto lleva tres siglos anclado a una ballena dormida. Hoy quiere remontar las nubes; no todos sus habitantes pueden subir con ella.</p><p>Aventura para cuatro personajes de nivel 19 (reglas de 2024), Dos sesiones de tres horas. 6 escenas ilustradas, 2 planos tácticos, 8 fichas con retrato y figura, 4 ayudas, banda sonora, MR- Dirección y libro PDF. En español y en inglés.</p><p><strong>EN ·</strong> For three hundred years the harbor has rested on a sleeping whale. Today she wants to rise through the clouds; not everyone can go with her.</p><p>An adventure for four level-19 characters (2024 rules), Two three-hour sessions. 6 illustrated scenes, 2 tactical maps, 8 sheets with portrait and figure, 4 handouts, a soundtrack, MR- Dirección and a PDF book. In Spanish and English.</p>",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs",
+    "scripts/mr-capa.mjs"
+  ],
+  "styles": [
+    "styles/book.css",
+    "styles/mr-capa.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.3",
+          "verified": "5.3"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "mr-direccion",
+        "type": "module",
+        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.18.3"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "party-corner-portraits-plus",
+        "type": "module",
+        "reason": "Retratos del grupo en la esquina (integración MR)",
+        "manifest": "https://github.com/ManuRomera/party-corner-portraits-plus/releases/latest/download/module.json"
+      },
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "reason": "Dados con los colores de la aventura / Dice in the adventure's colours"
+      }
+    ]
+  },
+  "license": "https://github.com/ManuRomera/mr-ballena-cielo/blob/main/LICENSE.md",
+  "readme": "https://github.com/ManuRomera/mr-ballena-cielo#readme",
+  "media": [
+    {
+      "type": "cover",
+      "url": "assets/cover.webp"
+    }
+  ],
+  "url": "https://github.com/ManuRomera/mr-ballena-cielo",
+  "manifest": "https://github.com/ManuRomera/mr-ballena-cielo/releases/latest/download/module.json",
+  "download": "https://github.com/ManuRomera/mr-ballena-cielo/releases/download/v1.6.0/mr-ballena-cielo.zip",
+  "changelog": "https://github.com/ManuRomera/mr-ballena-cielo/blob/main/CHANGELOG.md"
+}

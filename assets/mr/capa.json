@@ -1,0 +1,90 @@
+{
+ "titulo": {
+  "es": "La ballena que sostiene el cielo",
+  "en": "The Whale That Holds the Sky"
+ },
+ "sinopsis": {
+  "es": "El puerto lleva tres siglos anclado a una ballena dormida. Hoy quiere remontar las nubes; no todos sus habitantes pueden subir con ella.",
+  "en": "For three hundred years the harbor has rested on a sleeping whale. Today she wants to rise through the clouds; not everyone can go with her."
+ },
+ "primera": "storm",
+ "musica": [
+  {
+   "nombre": "Born of the Sky",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/08/BornOfTheSky.mp3",
+   "archivo": "born-of-the-sky.ogg"
+  },
+  {
+   "nombre": "Óró Sé do Bheatha Bhaile (80 BPM)",
+   "autor": "Alexander Nakarada (creatorchords.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/%C3%93r%C3%B3_S%C3%A9_do_Bheatha_Bhaile_80BPM.mp3",
+   "archivo": "oro-se-80bpm.ogg"
+  },
+  {
+   "nombre": "Memories of Stone",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/02/MemoriesOfStone.mp3",
+   "archivo": "memories-of-stone.ogg"
+  },
+  {
+   "nombre": "In This Moment",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/08/InThisMoment.mp3",
+   "archivo": "in-this-moment.ogg"
+  },
+  {
+   "nombre": "Katabasis II",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3",
+   "archivo": "katabasis-ii.ogg"
+  },
+  {
+   "nombre": "Hope",
+   "autor": "Alexander Nakarada (creatorchords.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Hope.mp3",
+   "archivo": "hope-nakarada.ogg"
+  },
+  {
+   "nombre": "Monster 02",
+   "autor": "Little Robot Sound Factory (littlerobotsoundfactory.com)",
+   "licencia": "CC-BY 3.0",
+   "origen": "https://opengameart.org/content/horror-sound-effects-library",
+   "archivo": "monster-02.ogg"
+  },
+  {
+   "nombre": "spring 03",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo": "spring-03.ogg"
+  },
+  {
+   "nombre": "gong 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo": "gong-01.ogg"
+  },
+  {
+   "nombre": "Song of the Forge",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/11/SongOfTheForge.mp3",
+   "archivo": "song-of-the-forge.ogg"
+  },
+  {
+   "nombre": "Phoenix",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/03/Phoenix2026.mp3",
+   "archivo": "phoenix-2026.ogg"
+  }
+ ]
+}
